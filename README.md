@@ -2,6 +2,10 @@
 
 > **Note:** This repository is a **technical showcase** of the SavePlate architecture and development process. It contains the documentation, architectural decisions, and work logs generated during the engineering of the platform.
 
+## 🌟 About The Project
+**SavePlate** is a marketplace platform connecting food establishments with consumers to sell surplus food at discounted prices.
+It aims to fight food waste while providing affordable high-quality meals and extra revenue for partners.
+
 ## 🔗 Live Project
 Access the live application here: **[saveplate.oconnector.tech](https://saveplate.oconnector.tech)**
 
